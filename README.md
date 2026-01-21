@@ -51,29 +51,7 @@ This is an **intentional and industry-standard practice**, as:
 
 ---
 
-## 5. Project Structure
-fraud-detection-capstone/
-│
-├── Notebooks/
-│ ├── 01_Data_Understanding.ipynb
-│ ├── 02_EDA.ipynb
-│ ├── 03_Feature_Engineering.ipynb
-│ ├── 04_Anomaly_Detection.ipynb
-│ ├── 05_Model_Training.ipynb
-│ └── 06_Evaluation_Threshold.ipynb
-│
-├── Reports/
-│ └── Capstone_Report.pdf
-│
-├── README.md
-├── requirements.txt
-└── .gitignore
-
-
-
----
-
-## 6. Methodology
+## 5. Methodology
 The project follows a structured data science workflow:
 1. Data understanding and initial inspection  
 2. Exploratory Data Analysis (EDA)  
@@ -84,7 +62,7 @@ The project follows a structured data science workflow:
 
 ---
 
-## 7. Models and Techniques Used
+## 6. Models and Techniques Used
 ### Anomaly Detection
 - Isolation Forest
 - Statistical threshold-based techniques
@@ -95,7 +73,7 @@ The project follows a structured data science workflow:
 
 ---
 
-## 8. Evaluation Metrics
+## 7. Evaluation Metrics
 Given the imbalanced nature of fraud datasets, the following metrics are used:
 - Precision
 - Recall
@@ -106,7 +84,7 @@ Given the imbalanced nature of fraud datasets, the following metrics are used:
 
 ---
 
-## 9. Tools & Technologies
+## 8. Tools & Technologies
 - **Programming Language:** Python  
 - **Libraries:** Pandas, NumPy, Scikit-learn  
 - **Visualization:** Matplotlib, Seaborn  
@@ -114,7 +92,7 @@ Given the imbalanced nature of fraud datasets, the following metrics are used:
 
 ---
 
-## 10. Key Outcomes
+## 9. Key Outcomes
 - Developed an end-to-end fraud detection pipeline
 - Applied anomaly detection for rare event identification
 - Evaluated models using business-relevant metrics
@@ -122,12 +100,12 @@ Given the imbalanced nature of fraud datasets, the following metrics are used:
 
 ---
 
-## 11. Author
+## 10. Author
 **Shahid Shaikh**  
 MSc Data Science  
 
 ---
 
-## 12. Disclaimer
+## 11. Disclaimer
 This repository focuses on modeling, evaluation, and methodology.  
 Raw datasets are excluded due to GitHub size constraints and best practices in data version control.
